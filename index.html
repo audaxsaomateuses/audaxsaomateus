@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audax São Mateus — O Bicolor do Norte</title>
+<meta name="description" content="Site oficial do Audax São Mateus: história, resultados, calendário de jogos e notícias do clube.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== CABEÇALHO / NAVEGAÇÃO ===================== -->
+<header class="topo" id="topo">
+  <div class="topo-conteudo">
+    <a href="#inicio" class="marca">
+      <img src="imagens/escudo.png" alt="Escudo do Audax São Mateus" class="marca-escudo-img">
+      <span class="marca-texto">Audax <strong>São Mateus</strong></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#historia">História</a>
+      <a href="#jogos">Resultados</a>
+      <a href="#calendario">Calendário</a>
+      <a href="#redes">Redes Sociais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="onda-topo" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C300,70 900,-10 1200,30 L1200,0 L0,0 Z"></path></svg>
+  </div>
+  <div class="hero-conteudo">
+    <p class="eyebrow">São Mateus · Espírito Santo · Fundado em 2023</p>
+    <h1>Audax São Mateus, guerreiros do Sernamby, o começo de uma velha história</h1>
+    <p class="hero-sub">Do futebol de base às categorias profissionais: acompanhe a trajetória, os resultados e os próximos jogos do Audax São Mateus.</p>
+    <div class="hero-cta">
+      <a href="#jogos" class="botao botao-dourado">Ver últimos resultados</a>
+      <a href="#historia" class="botao botao-linha">Conhecer a história</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HISTÓRIA ===================== -->
+<section class="secao secao-historia" id="historia">
+  <div class="secao-cabecalho">
+    <p class="eyebrow">A trajetória</p>
+    <h2>História do clube</h2>
+  </div>
+  <div class="linha-do-tempo" id="linhaHistoria">
+    <!-- Preenchido via JS a partir de dados.js -->
+  </div>
+</section>
+
+<!-- ===================== RESULTADOS ===================== -->
+<section class="secao secao-clara" id="jogos">
+  <div class="secao-cabecalho">
+    <p class="eyebrow">Placar</p>
+    <h2>Resultados</h2>
+  </div>
+  <div class="filtro-categorias" data-alvo="listaResultados">
+    <button class="filtro-botao" data-categoria="sub15">Sub-15</button>
+    <button class="filtro-botao" data-categoria="sub17">Sub-17</button>
+    <button class="filtro-botao ativo" data-categoria="profissional">Profissional</button>
+  </div>
+  <div class="lista-jogos" id="listaResultados">
+    <!-- Preenchido via JS -->
+  </div>
+</section>
+
+<!-- ===================== CALENDÁRIO ===================== -->
+<section class="secao" id="calendario">
+  <div class="secao-cabecalho">
+    <p class="eyebrow">Agenda</p>
+    <h2>Próximos jogos</h2>
+  </div>
+  <div class="filtro-categorias" data-alvo="listaCalendario">
+    <button class="filtro-botao" data-categoria="sub15">Sub-15</button>
+    <button class="filtro-botao" data-categoria="sub17">Sub-17</button>
+    <button class="filtro-botao ativo" data-categoria="profissional">Profissional</button>
+  </div>
+  <div class="lista-jogos" id="listaCalendario">
+    <!-- Preenchido via JS -->
+  </div>
+</section>
+
+<!-- ===================== REDES SOCIAIS ===================== -->
+<section class="secao secao-clara" id="redes">
+  <div class="secao-cabecalho">
+    <p class="eyebrow">Acompanhe o clube</p>
+    <h2>Redes Sociais</h2>
+  </div>
+  <div class="lista-redes">
+    <a href="https://www.instagram.com/a.saomateuses/" target="_blank" rel="noopener" class="cartao-rede">
+      <span class="rede-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="5" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="17.6" cy="6.4" r="1.1" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="rede-texto">
+        <span class="rede-nome">Instagram</span>
+        <span class="rede-detalhe">@a.saomateuses</span>
+      </span>
+    </a>
+    <a href="https://www.youtube.com/@AudaxS%C3%A3oMateusTV" target="_blank" rel="noopener" class="cartao-rede">
+      <span class="rede-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="5" width="20" height="14" rx="4" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M10 9.5L15 12L10 14.5V9.5Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="rede-texto">
+        <span class="rede-nome">YouTube</span>
+        <span class="rede-detalhe">Audax São Mateus TV</span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== CONTATO / RODAPÉ ===================== -->
+<footer class="rodape" id="contato">
+  <div class="onda-topo onda-rodape" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C300,-10 900,70 1200,30 L1200,60 L0,60 Z"></path></svg>
+  </div>
+  <div class="rodape-conteudo">
+    <div>
+      <img src="imagens/escudo.png" alt="Escudo do Audax São Mateus" class="rodape-escudo-img">
+      <p class="rodape-texto">Audax São Mateus — o futebol do Norte do Espírito Santo.</p>
+    </div>
+    <div class="rodape-contato">
+      <p>Cidade: São Mateus, ES</p>
+      <p>Federação: FES — Federação de Futebol do Estado do Espírito Santo</p>
+      <p><a href="mailto:audaxsaomateuses@gmail.com">audaxsaomateuses@gmail.com</a></p>
+    </div>
+  </div>
+  <p class="rodape-legal">© <span id="anoAtual"></span> Audax São Mateus. Site criado para o clube — edite tudo em <code>dados.js</code>.</p>
+</footer>
+
+<script src="dados.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
